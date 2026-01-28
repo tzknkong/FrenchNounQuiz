@@ -1,0 +1,802 @@
+[
+  {
+    "id": "50",
+    "french": "le temps",
+    "english": "the time",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "time"
+  },
+  {
+    "id": "51",
+    "french": "l'homme",
+    "english": "the man",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "52",
+    "french": "la façon",
+    "english": "the way",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "53",
+    "french": "les gens",
+    "english": "the people",
+    "gender": "masculine",
+    "number": "plural",
+    "category": "people"
+  },
+  {
+    "id": "54",
+    "french": "la vie",
+    "english": "the life",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "time"
+  },
+  {
+    "id": "55",
+    "french": "le jour",
+    "english": "the day",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "time"
+  },
+  {
+    "id": "56",
+    "french": "le travail",
+    "english": "the work",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "57",
+    "french": "l'appel",
+    "english": "the call",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "58",
+    "french": "la nuit",
+    "english": "the night",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "time"
+  },
+  {
+    "id": "59",
+    "french": "la maison",
+    "english": "the home",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "places"
+  },
+  {
+    "id": "60",
+    "french": "la pensée",
+    "english": "the thought",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "61",
+    "french": "l'argent",
+    "english": "the money",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "objects"
+  },
+  {
+    "id": "62",
+    "french": "le nom",
+    "english": "the name",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "63",
+    "french": "le père",
+    "english": "the father",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "64",
+    "french": "le mec",
+    "english": "the guy",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "65",
+    "french": "la place",
+    "english": "the place",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "places"
+  },
+  {
+    "id": "66",
+    "french": "le sentiment",
+    "english": "the feel",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "67",
+    "french": "la fille",
+    "english": "the girl",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "68",
+    "french": "la maison",
+    "english": "the house",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "places"
+  },
+  {
+    "id": "69",
+    "french": "la gauche",
+    "english": "the left",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "70",
+    "french": "le droit",
+    "english": "the right",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "71",
+    "french": "la mère",
+    "english": "the mother",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "72",
+    "french": "le cours",
+    "english": "the course",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "73",
+    "french": "le papa",
+    "english": "the dad",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "74",
+    "french": "le monde",
+    "english": "the world",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "75",
+    "french": "le fils",
+    "english": "the son",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "76",
+    "french": "la voiture",
+    "english": "the car",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "objects"
+  },
+  {
+    "id": "77",
+    "french": "la femme",
+    "english": "the woman",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "78",
+    "french": "la masculine or amie",
+    "english": "the friend - ami",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "79",
+    "french": "l'esprit",
+    "english": "the mind",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "80",
+    "french": "la tête",
+    "english": "the head",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "body"
+  },
+  {
+    "id": "81",
+    "french": "la maman",
+    "english": "the mom",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "82",
+    "french": "le garçon",
+    "english": "the boy",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "83",
+    "french": "l'emploi",
+    "english": "the job",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "84",
+    "french": "le bébé",
+    "english": "the baby",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "85",
+    "french": "la famille",
+    "english": "the family",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "86",
+    "french": "la chambre",
+    "english": "the room",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "places"
+  },
+  {
+    "id": "87",
+    "french": "le frère",
+    "english": "the brother",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "88",
+    "french": "la tête",
+    "english": "the head",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "body"
+  },
+  {
+    "id": "89",
+    "french": "l'idée",
+    "english": "the idea",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "90",
+    "french": "l'épouse",
+    "english": "the wife",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "91",
+    "french": "le début",
+    "english": "the start",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "nature"
+  },
+  {
+    "id": "92",
+    "french": "la porte",
+    "english": "the door",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "objects"
+  },
+  {
+    "id": "93",
+    "french": "le morceau",
+    "english": "the bit",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "94",
+    "french": "l'affaire",
+    "english": "the matter",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "95",
+    "french": "la course",
+    "english": "the run",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "96",
+    "french": "l'école",
+    "english": "the school",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "places"
+  },
+  {
+    "id": "97",
+    "french": "le jeu",
+    "english": "the play",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "98",
+    "french": "le problème",
+    "english": "the problem",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "99",
+    "french": "la fin",
+    "english": "the end",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "100",
+    "french": "le téléphone",
+    "english": "the phone",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "objects"
+  },
+  {
+    "id": "101",
+    "french": "l'espoir",
+    "english": "the hope",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "102",
+    "french": "l'excuse",
+    "english": "the excuse",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "103",
+    "french": "le visage",
+    "english": "the face",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "body"
+  },
+  {
+    "id": "104",
+    "french": "le tour",
+    "english": "the turn",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "105",
+    "french": "la police",
+    "english": "the police",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "106",
+    "french": "le cœur",
+    "english": "the heart",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "body"
+  },
+  {
+    "id": "107",
+    "french": "l'inquiétude",
+    "english": "the worry",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "108",
+    "french": "les affaires",
+    "english": "the business",
+    "gender": "feminine",
+    "number": "plural",
+    "category": "general"
+  },
+  {
+    "id": "109",
+    "french": "la montre",
+    "english": "the watch",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "110",
+    "french": "la masculine or année",
+    "english": "the year - an",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "time"
+  },
+  {
+    "id": "111",
+    "french": "la main",
+    "english": "the hand",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "body"
+  },
+  {
+    "id": "112",
+    "french": "le médecin",
+    "english": "the doctor",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "113",
+    "french": "l'assise",
+    "english": "the sit",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "114",
+    "french": "la seconde",
+    "english": "the second",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "115",
+    "french": "l'enfant",
+    "english": "the kid",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "116",
+    "french": "le paiement",
+    "english": "the pay",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "117",
+    "french": "l'eau",
+    "english": "the water",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "food"
+  },
+  {
+    "id": "118",
+    "french": "la mort",
+    "english": "the death",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "119",
+    "french": "les choses",
+    "english": "the stuff",
+    "gender": "feminine",
+    "number": "plural",
+    "category": "general"
+  },
+  {
+    "id": "120",
+    "french": "la minute",
+    "english": "the minute",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "time"
+  },
+  {
+    "id": "121",
+    "french": "la partie",
+    "english": "the part",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "122",
+    "french": "la personne",
+    "english": "the person",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "123",
+    "french": "la boisson",
+    "english": "the drink",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "124",
+    "french": "le changement",
+    "english": "the change",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "125",
+    "french": "le coup",
+    "english": "the hit",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "126",
+    "french": "le chèque",
+    "english": "the check",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "127",
+    "french": "la musique",
+    "english": "the music",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "128",
+    "french": "l'intérieur",
+    "english": "the inside",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "129",
+    "french": "le sommeil",
+    "english": "the sleep",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "130",
+    "french": "la masculine or mienne",
+    "english": "the mine - mien",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "131",
+    "french": "l'accord",
+    "english": "the deal",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "132",
+    "french": "le point",
+    "english": "the point",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "133",
+    "french": "le corps",
+    "english": "the body",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "body"
+  },
+  {
+    "id": "134",
+    "french": "le cher",
+    "english": "the dear",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "135",
+    "french": "la chance",
+    "english": "the chance",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "136",
+    "french": "la fermeture",
+    "english": "the close",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "137",
+    "french": "la fête",
+    "english": "the party",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "138",
+    "french": "la fille",
+    "english": "the daughter",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "139",
+    "french": "le mot",
+    "english": "the word",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "140",
+    "french": "l'amusement",
+    "english": "the fun",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "141",
+    "french": "le numéro",
+    "english": "the number",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "142",
+    "french": "l'histoire",
+    "english": "the story",
+    "gender": "feminine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "143",
+    "french": "l'ensemble",
+    "english": "the set",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "144",
+    "french": "le souhait",
+    "english": "the wish",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "145",
+    "french": "le mari",
+    "english": "the husband",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  },
+  {
+    "id": "146",
+    "french": "le feu",
+    "english": "the fire",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "nature"
+  },
+  {
+    "id": "147",
+    "french": "le combat",
+    "english": "the fight",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "148",
+    "french": "le repos",
+    "english": "the rest",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "general"
+  },
+  {
+    "id": "149",
+    "french": "le moment",
+    "english": "the moment",
+    "gender": "masculine",
+    "number": "singular",
+    "category": "people"
+  }
+]

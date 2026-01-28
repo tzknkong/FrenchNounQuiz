@@ -18,6 +18,10 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'chart.bar.fill': 'bar-chart',
+  'speaker.wave.2.fill': 'volume-up',
+  'gearshape.fill': 'settings',
+  'book.fill': 'book',
 } as IconMapping;
 
 /**

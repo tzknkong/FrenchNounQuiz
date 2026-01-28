@@ -67,7 +67,8 @@ export function SettingsScreen() {
         </View>
       </View>
 
-      {/* Categories Section */}
+      {/* Categories Section hidden per user request */}
+      {/* 
       <View style={styles.section}>
         <View style={styles.header}>
           <Text style={styles.title}>Categories</Text>
@@ -101,6 +102,7 @@ export function SettingsScreen() {
           })}
         </View>
       </View>
+      */}
     </ScrollView>
   );
 }

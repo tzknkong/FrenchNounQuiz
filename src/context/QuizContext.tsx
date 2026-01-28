@@ -154,8 +154,6 @@ function quizReducer(state: QuizState, action: QuizAction): QuizState {
     case 'RESET_QUIZ':
       return {
         ...initialState,
-        wrongAnswers: state.wrongAnswers,
-        bestStreak: state.bestStreak,
         selectedCategories: state.selectedCategories,
         selectedQuizTypes: state.selectedQuizTypes,
       };

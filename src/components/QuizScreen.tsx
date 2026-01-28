@@ -1,5 +1,5 @@
 import React from 'react';
-import { View, Text, StyleSheet, TouchableOpacity, Animated } from 'react-native';
+import { View, Text, StyleSheet, TouchableOpacity, Animated, ScrollView } from 'react-native';
 import { useQuiz } from '../context/QuizContext';
 import { generateQuizQuestion, generateReviewQuestion } from '../data/frenchNouns';
 import * as Speech from 'expo-speech';
@@ -198,73 +198,79 @@ export function QuizScreen() {
 
   return (
     <Animated.View style={[styles.container, { opacity: fadeAnim }]}>
-      <View style={styles.header}>
-        <View>
-          <Text style={styles.score}>Score: {state.score}/{state.totalQuestions}</Text>
-          {state.isReviewMode && <Text style={styles.reviewModeText}>Review Mode</Text>}
-          {isReviewQuestion && !state.isReviewMode && (
-            <Text style={styles.reviewBadge}>Review</Text>
-          )}
+      <ScrollView 
+        showsVerticalScrollIndicator={true} 
+        style={styles.scrollView}
+        contentContainerStyle={styles.scrollContent}
+      >
+        <View style={styles.header}>
+          <View>
+            <Text style={styles.score}>Score: {state.score}/{state.totalQuestions}</Text>
+            {state.isReviewMode && <Text style={styles.reviewModeText}>Review Mode</Text>}
+            {isReviewQuestion && !state.isReviewMode && (
+              <Text style={styles.reviewBadge}>Review</Text>
+            )}
+          </View>
+          <View style={styles.headerRight}>
+            <Text style={styles.streak}>Streak: {state.streak}</Text>
+            {state.wrongAnswers.length > 0 && (
+              <Text style={styles.wrongCount}>{state.wrongAnswers.length} to review</Text>
+            )}
+          </View>
         </View>
-        <View style={styles.headerRight}>
-          <Text style={styles.streak}>Streak: {state.streak}</Text>
-          {state.wrongAnswers.length > 0 && (
-            <Text style={styles.wrongCount}>{state.wrongAnswers.length} to review</Text>
+
+        <View style={styles.questionContainer}>
+          {hintText ? <Text style={styles.englishHint}>{hintText}</Text> : null}
+          <Text style={styles.question}>{getQuestionText()}</Text>
+          {wordProgress && (
+            <Text style={styles.progressText}>{wordProgress}</Text>
           )}
-        </View>
-      </View>
-
-      <View style={styles.questionContainer}>
-        {hintText ? <Text style={styles.englishHint}>{hintText}</Text> : null}
-        <Text style={styles.question}>{getQuestionText()}</Text>
-        {wordProgress && (
-          <Text style={styles.progressText}>{wordProgress}</Text>
-        )}
-        <TouchableOpacity 
-          style={styles.speakerButton} 
-          onPress={() => state.currentQuestion && speak(state.currentQuestion.noun.french)}
-        >
-          <IconSymbol name="speaker.wave.2.fill" size={24} color="#3B82F6" />
-          <Text style={styles.speakerText}>Listen</Text>
-        </TouchableOpacity>
-      </View>
-
-      <View style={styles.optionsContainer}>
-        {state.currentQuestion.options.map((option) => (
-          <TouchableOpacity
-            key={option}
-            style={[styles.option, { backgroundColor: getAnswerColor(option) }]}
-            onPress={() => handleAnswer(option)}
-            disabled={showResult}
+          <TouchableOpacity 
+            style={styles.speakerButton} 
+            onPress={() => state.currentQuestion && speak(state.currentQuestion.noun.french)}
           >
-            <Text style={[styles.optionText, { color: getAnswerTextColor(option) }]}>
-              {formatAnswer(option)}
-            </Text>
-          </TouchableOpacity>
-        ))}
-      </View>
-
-      {showResult && (
-        <View style={styles.resultContainer}>
-          <Text style={[
-            styles.resultText,
-            { color: selectedAnswer === state.currentQuestion?.correctAnswer ? '#10B981' : '#EF4444' }
-          ]}>
-            {selectedAnswer === state.currentQuestion?.correctAnswer ? 'Correct!' : 'Wrong!'}
-          </Text>
-          <Text style={styles.correctAnswer}>
-            {state.currentQuestion.questionType === 'frenchToEnglish' 
-              ? `${state.currentQuestion.noun.french} = ${state.currentQuestion.correctAnswer}`
-              : state.currentQuestion.questionType === 'englishToFrench'
-              ? `${state.currentQuestion.noun.english} = ${state.currentQuestion.correctAnswer}`
-              : `Correct answer: ${state.currentQuestion.correctAnswer}`
-            }
-          </Text>
-          <TouchableOpacity style={styles.nextButton} onPress={handleNextQuestion}>
-            <Text style={styles.nextButtonText}>Next Question</Text>
+            <IconSymbol name="speaker.wave.2.fill" size={24} color="#3B82F6" />
+            <Text style={styles.speakerText}>Listen</Text>
           </TouchableOpacity>
         </View>
-      )}
+
+        <View style={styles.optionsContainer}>
+          {state.currentQuestion.options.map((option) => (
+            <TouchableOpacity
+              key={option}
+              style={[styles.option, { backgroundColor: getAnswerColor(option) }]}
+              onPress={() => handleAnswer(option)}
+              disabled={showResult}
+            >
+              <Text style={[styles.optionText, { color: getAnswerTextColor(option) }]}>
+                {formatAnswer(option)}
+              </Text>
+            </TouchableOpacity>
+          ))}
+        </View>
+
+        {showResult && (
+          <View style={styles.resultContainer}>
+            <Text style={[
+              styles.resultText,
+              { color: selectedAnswer === state.currentQuestion?.correctAnswer ? '#10B981' : '#EF4444' }
+            ]}>
+              {selectedAnswer === state.currentQuestion?.correctAnswer ? 'Correct!' : 'Wrong!'}
+            </Text>
+            <Text style={styles.correctAnswer}>
+              {state.currentQuestion.questionType === 'frenchToEnglish' 
+                ? `${state.currentQuestion.noun.french} = ${state.currentQuestion.correctAnswer}`
+                : state.currentQuestion.questionType === 'englishToFrench'
+                ? `${state.currentQuestion.noun.english} = ${state.currentQuestion.correctAnswer}`
+                : `Correct answer: ${state.currentQuestion.correctAnswer}`
+              }
+            </Text>
+            <TouchableOpacity style={styles.nextButton} onPress={handleNextQuestion}>
+              <Text style={styles.nextButtonText}>Next Question</Text>
+            </TouchableOpacity>
+          </View>
+        )}
+      </ScrollView>
     </Animated.View>
   );
 }
@@ -272,8 +278,14 @@ export function QuizScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    padding: 20,
     backgroundColor: '#F9FAFB',
+  },
+  scrollView: {
+    flex: 1,
+  },
+  scrollContent: {
+    padding: 20,
+    paddingBottom: 100, // Extra space to ensure we can scroll past buttons
   },
   header: {
     flexDirection: 'row',

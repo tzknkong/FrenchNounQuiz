@@ -32,7 +32,7 @@ export function StatsScreen({ onStartReview }: { onStartReview: () => void }) {
   const almostMastered = getAlmostMastered();
 
   return (
-    <ScrollView style={styles.container}>
+    <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent}>
       <View style={styles.header}>
         <Text style={styles.title}>Your Progress</Text>
       </View>
@@ -106,7 +106,10 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#F9FAFB',
+  },
+  scrollContent: {
     padding: 20,
+    paddingBottom: 60,
   },
   header: {
     marginBottom: 30,

@@ -32,7 +32,7 @@ export function SettingsScreen() {
   const isAllCategoriesSelected = state.selectedCategories.length === allCategories.length || state.selectedCategories.length === 0;
 
   return (
-    <ScrollView style={styles.container}>
+    <ScrollView style={styles.container} contentContainerStyle={styles.scrollContent}>
       {/* Quiz Types Section */}
       <View style={styles.section}>
         <View style={styles.header}>
@@ -109,6 +109,9 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: '#F9FAFB',
+  },
+  scrollContent: {
+    paddingBottom: 60,
   },
   section: {
     padding: 20,
